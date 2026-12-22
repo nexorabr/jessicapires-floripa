@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Jéssica Pires Doceria · Armação, Florianópolis</title>
+<meta name="description" content="Doceria em Florianópolis: bolo de morango, tortas, croissant, café e a vitrine da casa. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sansita:ital,wght@0,700;0,800;0,900;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--tinta:#2b1522;--rosa:#f4b6cf;--rosa2:#fbdce8;--fram:#c2255c;--luz:#f6c667;--creme:#fff6f0;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--tinta);background:var(--creme)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Sansita,serif;font-weight:800;line-height:1.02;letter-spacing:-.01em}
+.w{max-width:1160px;margin:0 auto;padding:0 var(--pad)}
+.sec{padding:72px 0}
+.rot{font:700 12px/1 "Plus Jakarta Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--fram);margin-bottom:14px}
+.esc .rot,.tin .rot{color:var(--luz)}
+.pil{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:6px;background:var(--tinta);color:var(--creme);font:700 16px "Plus Jakarta Sans";text-decoration:none;box-shadow:5px 5px 0 var(--fram)}
+.pil.cl{background:var(--creme);color:var(--tinta);box-shadow:5px 5px 0 var(--tinta)}
+.pil.lz{background:var(--luz);color:var(--tinta);box-shadow:5px 5px 0 var(--creme)}
+.onda{display:block;width:100%;height:34px}
+/* topo */
+.topo{background:var(--rosa);position:relative}
+.topo .g{display:grid;grid-template-columns:minmax(0,1fr);}
+.topo .foto{order:-1;position:relative;aspect-ratio:4/4.3;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:34px var(--pad) 40px}
+.marca{font:800 15px Sansita;letter-spacing:.02em;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.marca::before{content:"";width:34px;height:10px;background:var(--tinta);clip-path:path("M0 5 C4 -2 9 -2 13 5 S22 12 26 5 S31 -1 34 5 L34 7 C31 1 26 8 22 11 S9 10 5 3 Z");display:none}
+.topo h1{font-size:clamp(46px,13.4vw,92px);margin-bottom:18px}
+.topo h1 em{font-style:italic;color:var(--fram)}
+.topo p.lead{font-size:18px;max-width:34ch;margin-bottom:26px}
+.bt{display:flex;flex-wrap:wrap;gap:14px 16px;align-items:center}
+.bt a.t{font-weight:700;color:var(--tinta);text-underline-offset:4px;min-height:48px;display:inline-flex;align-items:center}
+.sel{position:absolute;right:14px;top:14px;background:var(--luz);color:var(--tinta);padding:10px 14px;border-radius:4px;font:800 15px/1.1 Sansita;box-shadow:4px 4px 0 var(--tinta)}
+.sel b{font-size:28px;display:block}
+/* faixa */
+.faixa{background:var(--tinta);color:var(--creme);padding:34px 0 40px}
+.faixa .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:center}
+.faixa b{display:block;font:900 clamp(30px,8vw,54px)/1 Sansita;color:var(--luz)}
+.faixa span{font-size:13px;line-height:1.3;display:block;margin-top:6px}
+/* vitrine */
+.esc{background:var(--tinta);color:var(--creme)}
+.esc h2,.tin h2{color:var(--creme)}
+h2{font-size:clamp(36px,10vw,60px);margin-bottom:14px}
+.intro{max-width:46ch;opacity:.92;margin-bottom:38px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--creme);color:var(--tinta);border-radius:8px 8px 8px 8px;overflow:hidden;box-shadow:5px 5px 0 var(--fram);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/5;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .t{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:22px}
+.card p{font-size:14px;line-height:1.4;flex:1}
+.card a{margin-top:8px;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:5px;background:var(--fram);color:#fff;font:700 15px "Plus Jakarta Sans";text-decoration:none}
+/* a casa */
+.casa .g{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa .pic img{width:100%;border-radius:8px}
+.casa .duo{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.casa h2{margin-bottom:16px}
+.casa .fachada{box-shadow:8px 8px 0 var(--rosa);border-radius:8px}
+.frase{background:var(--rosa);padding:70px 0}
+.frase p{font:800 clamp(30px,8.6vw,66px)/1.08 Sansita;max-width:18ch}
+.frase p span{color:var(--fram)}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:30px}
+.gal .pic{border-radius:8px;overflow:hidden;aspect-ratio:1}
+.gal .pic img{width:100%;height:100%;object-fit:cover}
+.gal .l{grid-column:1/-1}.gal .l .pic{aspect-ratio:16/10}
+/* depoimentos */
+.dep{background:var(--rosa)}
+.dep .l{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:30px}
+.dep blockquote{background:var(--creme);padding:24px 22px;border-radius:8px;box-shadow:5px 5px 0 var(--tinta);display:flex;flex-direction:column;gap:14px}
+.dep blockquote p{font:600 17px/1.5 "Plus Jakarta Sans"}
+.dep cite{font-style:normal;font-size:13px;font-weight:700;color:var(--fram)}
+.est{color:var(--fram);letter-spacing:.2em;font-size:15px}
+/* pedido */
+.ped{background:var(--creme)}
+.ped .g{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+[data-pedido]{background:#fff;border:2px solid var(--tinta);border-radius:8px;padding:24px 20px;box-shadow:7px 7px 0 var(--rosa)}
+[data-pedido] fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+[data-pedido] legend{font:800 22px Sansita;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;align-items:center;gap:12px;padding:10px 14px;border:2px solid var(--rosa);border-radius:6px;font-weight:600;background:var(--creme)}
+[data-pedido] label:has(input[type=checkbox])::before{content:"";width:20px;height:20px;border:2px solid var(--tinta);border-radius:4px;flex:none}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--tinta);color:var(--creme);border-color:var(--tinta)}
+[data-pedido] label:has(input[type=checkbox]:checked)::before{background:var(--luz);border-color:var(--luz)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--fram);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid var(--tinta);border-radius:6px;padding:0 14px;margin:6px 0 16px;font-family:inherit;background:var(--creme)}
+[data-pedido] [data-msg]{background:var(--rosa2);padding:14px;border-radius:6px;font-size:15px;margin-bottom:18px}
+[data-pedido] [data-envia]{display:flex;min-height:54px;align-items:center;justify-content:center;background:var(--fram);color:#fff;border-radius:6px;font:700 17px "Plus Jakarta Sans";text-decoration:none}
+.ped .foto img{border-radius:8px;width:100%}
+/* duvidas */
+.tin{background:var(--tinta);color:var(--creme)}
+details{border-top:1px solid rgba(255,246,240,.3)}
+details:last-of-type{border-bottom:1px solid rgba(255,246,240,.3)}
+summary{font:800 21px Sansita;padding:14px 0}
+details p{padding:0 0 18px;max-width:56ch;opacity:.95}
+/* horario */
+.hor{background:var(--rosa)}
+.hor .g{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.hor .h{font:900 clamp(40px,11vw,72px)/1 Sansita;margin:8px 0 6px}
+.hor address{font-style:normal;margin:14px 0 24px}
+footer{background:var(--tinta);color:var(--creme);padding:34px 0 calc(34px + 84px);font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer a{color:var(--luz)}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s;display:flex}
+.fixo.on{transform:none}
+.fixo a{flex:1;min-height:54px;display:flex;align-items:center;justify-content:center;border-radius:6px;background:var(--fram);color:#fff;font:700 17px "Plus Jakarta Sans";text-decoration:none;box-shadow:4px 4px 0 var(--tinta)}
+@media(min-width:900px){
+ :root{--pad:40px}
+ .sec{padding:110px 0}
+ .topo .g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(100svh,820px);align-items:stretch}
+ .topo .foto{order:2;aspect-ratio:auto}
+ .topo .tx{padding:72px 48px 72px max(40px,calc((100vw - 1160px)/2 + 40px));align-self:center}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+ .card h3{font-size:26px}.card p{font-size:15px}
+ .casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:64px}
+ .gal{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+ .gal .l{grid-column:span 2}.gal .l .pic{aspect-ratio:auto;height:100%}
+ .dep .l{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ped .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:64px}
+ .hor .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:64px}
+ .fixo{display:none}footer{padding-bottom:34px}
+}
+</style></head><body>
+<header class="topo">
+ <div class="g">
+  <div class="foto" data-entra="foto"><div class="pic" style="height:100%"><img src="img/flow-morango.jpg" alt="Fatia de bolo de morango com chantilly e suspiro" width="896" height="1200" style="height:100%;object-fit:cover"></div><div class="sel" data-abre="5"><b>4,7</b>no Google</div></div>
+  <div class="tx">
+   <p class="marca" data-abre="0">Armação · Florianópolis</p>
+   <h1 data-abre="1">Jéssica Pires <em>Doceria</em></h1>
+   <p class="lead" data-abre="2">Bolo de morango com suspiro, tortas, croissant, café e uma vitrine cheia de doces.</p>
+   <div class="bt" data-abre="3"><a class="pil" data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20da%20J%C3%A9ssica%20Pires%20Doceria%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a class="t" href="#vitrine">Ver a vitrine</a></div>
+  </div>
+ </div>
+</header>
+<svg class="onda" viewBox="0 0 1440 34" preserveAspectRatio="none" style="color:var(--tinta);background:var(--rosa)" aria-hidden="true"><path d="M0 34V14C60 -6 120 -6 180 14S300 34 360 14 480 -6 540 14s120 20 180 0 120-20 180 0 120 20 180 0 120-20 180 0 120 20 180 0V34z" fill="currentColor"/></svg>
+<section class="faixa"><div class="w">
+ <div><b>4,7</b><span>nota no Google</span></div><div><b>501</b><span>avaliações de clientes</span></div><div><b>7 dias</b><span>aberta de 13h às 19h30</span></div>
+</div></section>
+
+<section class="sec esc" id="vitrine"><div class="w">
+ <p class="rot">A vitrine</p><h2>O que a casa serve</h2>
+ <p class="intro">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Valores e o que tem hoje, a gente combina na conversa.</p>
+ <div class="cards">
+  <article class="card"><div class="pic"><img src="img/morango.jpg" alt="Bolo de morango" loading="lazy" width="1200" height="1500"></div><div class="t"><h3>Bolo de morango</h3><p>Camadas de massa clara, chantilly e pedaços de morango, com suspiro.</p><a data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20bolo%20de%20morango." target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/croissant.jpg" alt="Croissant" loading="lazy" width="1200" height="1500"></div><div class="t"><h3>Croissant</h3><p>Croissant dourado, aberto no prato.</p><a data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20croissant." target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/chocolate.jpg" alt="Bolo de chocolate" loading="lazy" width="1200" height="1500"></div><div class="t"><h3>Bolo de chocolate</h3><p>Fatia de bolo de chocolate com recheio em camadas.</p><a data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20bolo%20de%20chocolate." target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/chantilly.jpg" alt="Bebida com chantilly" loading="lazy" width="1200" height="1500"></div><div class="t"><h3>Bebida com chantilly</h3><p>Chantilly alto por cima, na xícara rosa.</p><a data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20bebida%20com%20chantilly." target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/bandeja.jpg" alt="Café e doces" loading="lazy" width="1200" height="1500"></div><div class="t"><h3>Café e doces</h3><p>Xícara de café, fatia com morango, folhado e doce na bandeja.</p><a data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20caf%C3%A9%20e%20doces." target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/vitrine.jpg" alt="A vitrine" loading="lazy" width="1200" height="1500"></div><div class="t"><h3>A vitrine</h3><p>Bolos, tortas e doces nas bandejas da vitrine.</p><a data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20a%20vitrine." target="_blank" rel="noopener">Pedir</a></div></article>
+
+ </div>
+</div></section>
+
+<section class="sec casa"><div class="w"><div class="g">
+ <div data-entra="foto"><div class="pic"><img class="fachada" src="img/fachada.jpg" alt="Fachada rosa da Jéssica Pires Doceria" width="900" height="1200" loading="lazy"></div></div>
+ <div>
+  <p class="rot">A casa</p><h2>Rosa por fora, rosa por dentro</h2>
+  <p style="margin-bottom:22px;max-width:44ch">A fachada rosa com o letreiro da Jéssica Pires chama de longe. Lá dentro tem salão com cadeiras rosa e uma faixa de luz em onda na parede.</p>
+  <div class="duo" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão com cadeiras rosa e luz em onda na parede" width="900" height="1200" loading="lazy" style="border-radius:8px"></div></div>
+ </div>
+</div></div></section>
+
+<section class="frase"><div class="w"><p data-palavras>Café da tarde com a família, <span>doce de vitrine</span> e uma fatia de morango.</p></div></section>
+
+<section class="sec"><div class="w">
+ <p class="rot">Galeria</p><h2>Do balcão à mesa</h2>
+ <div class="gal">
+  <div class="l"><div class="pic" data-entra="foto"><img class="in" src="img/mesa.jpg" alt="Mesa redonda com doces, fatias e bebidas" loading="lazy" width="1200" height="900"></div></div>
+  <div class="pic"><img src="img/bandeja.jpg" alt="Bandeja com café e doces" loading="lazy" width="1200" height="595"></div>
+  <div class="pic"><img src="img/vitrine-det.jpg" alt="Prateleiras da vitrine de doces" loading="lazy" width="1200" height="728"></div>
+  <div class="pic"><img src="img/morango-det.jpg" alt="Camadas do bolo de morango" loading="lazy" width="1200" height="772"></div>
+  <div class="pic"><img src="img/salao-det.jpg" alt="Faixa de luz em onda na parede do salão" loading="lazy" width="900" height="900"></div>
+ </div>
+</div></section>
+
+<section class="sec dep"><div class="w">
+ <p class="rot">Depoimentos</p><h2>Quem deu 5 estrelas</h2>
+ <div class="l">
+  <blockquote><span class="est" aria-label="5 estrelas">★★★★★</span><p>“Maravilhosa, contando os dias pra voltar a melhor fatia de morango com merengue que já comi”</p><cite>Zilmara B., no Google</cite></blockquote>
+  <blockquote><span class="est" aria-label="5 estrelas">★★★★★</span><p>“Lugar excelente, atendimento ótimo e o cardápio é maravilhoso,as tortas são uma delícia.Otimo lugar para o café da tarde com a família!”</p><cite>Ana Paula L., no Google</cite></blockquote>
+  <blockquote><span class="est" aria-label="5 estrelas">★★★★★</span><p>“Tudo maravilhoso! Doces deliciosos, qualidade excelente e um ambiente lindo e acolhedor. O bolo de morango com suspiro é, sem dúvidas, o grande destaque! Uma doceria que encanta em cada detalhe.”</p><cite>Izadora F., no Google</cite></blockquote>
+
+ </div>
+</div></section>
+
+<section class="sec ped" id="pedido"><div class="w"><div class="g">
+ <div>
+  <p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2>
+  <p style="max-width:42ch;margin-bottom:24px">Marque o que quer, escreva algum detalhe e envie. A mensagem chega pronta no WhatsApp da doceria.</p>
+  <div class="foto" data-entra="foto"><div class="pic"><img src="img/flow-cafe.jpg" alt="Bandeja com café e doces" width="1200" height="1200" loading="lazy"></div></div>
+ </div>
+ <form data-pedido="5548984417260" data-oi="Oi, Jéssica Pires Doceria! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Escolha o que quer</legend>
+   <label><input type="checkbox" value="fatia de bolo de morango" checked>Bolo de morango</label>
+   <label><input type="checkbox" value="croissant">Croissant</label>
+   <label><input type="checkbox" value="fatia de bolo de chocolate">Bolo de chocolate</label>
+   <label><input type="checkbox" value="bebida com chantilly">Bebida com chantilly</label>
+   <label><input type="checkbox" value="café">Café</label>
+   <label><input type="checkbox" value="doces da vitrine">Doces da vitrine</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Jéssica Pires Doceria! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia href="https://wa.me/5548984417260" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></div></section>
+
+<section class="sec tin"><div class="w">
+ <p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+ <div style="margin-top:28px">
+  <details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o pedido" e envie pelo WhatsApp. Também dá para tocar em pedir em cada item da vitrine.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+  <details><summary>Que horas abre?</summary><p>Todos os dias, das 13h às 19h30.</p></details>
+  <details><summary>Dá para ir aí?</summary><p>Dá sim. A doceria fica na Rod. Francisco Thomaz dos Santos, 7018, Armação, Florianópolis, com salão para sentar.</p></details>
+  <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Quais itens tem hoje?</summary><p>Pergunte no WhatsApp: a vitrine muda e a gente responde o que está disponível.</p></details>
+ </div>
+</div></section>
+
+<section class="sec hor"><div class="w"><div class="g">
+ <div><p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2><p class="h">13h às 19h30</p><p>Todos os dias, de segunda a domingo.</p>
+  <address>Rod. Francisco Thomaz dos Santos, 7018<br>Armação, Florianópolis, SC · 88066-260</address>
+  <div class="bt"><a class="pil" data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20da%20J%C3%A9ssica%20Pires%20Doceria.%20Posso%20fazer%20uma%20pergunta%3F" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div>
+ <div data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de doces da Jéssica Pires Doceria" width="900" height="1200" loading="lazy" style="border-radius:8px;box-shadow:8px 8px 0 var(--tinta)"></div></div>
+</div></div></section>
+<footer><div class="w"><span>Jéssica Pires Doceria · Armação, Florianópolis</span><a href="https://instagram.com/jessicapiresdoceria/" target="_blank" rel="noopener">@jessicapiresdoceria</a></div></footer>
+<div class="fixo" id="fixo"><a data-btn href="https://wa.me/5548984417260?text=Oi%21%20Vim%20pelo%20site%20da%20J%C3%A9ssica%20Pires%20Doceria%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener("scroll",()=>document.getElementById("fixo").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
